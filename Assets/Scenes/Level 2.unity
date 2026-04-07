@@ -36559,6 +36559,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 6522349428338000505, guid: 372a09d660da25b40a23ffb1f114fdaa, type: 3}
+      propertyPath: portal
+      value: 
+      objectReference: {fileID: 1449984790}
     - target: {fileID: 6848513467916476954, guid: 372a09d660da25b40a23ffb1f114fdaa, type: 3}
       propertyPath: m_Name
       value: Monster
